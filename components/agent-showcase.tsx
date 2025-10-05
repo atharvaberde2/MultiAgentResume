@@ -2,38 +2,38 @@ import { Card } from "@/components/ui/card"
 
 const agents = [
   {
-    name: "Content Strategist",
-    description: "Analyzes career trajectory and develops personal brand positioning",
+    name: "Content Reviewer",
+    description: "Reviews your career achievements and provides feedback on personal branding and content quality",
     icon: "📝",
   },
   {
-    name: "Industry Intelligence",
-    description: "Real-time job market analysis and trend identification",
+    name: "Industry Analyzer",
+    description: "Analyzes your resume against current job market trends and provides industry-specific recommendations",
     icon: "📊",
   },
   {
-    name: "ATS Optimization",
-    description: "Ensures compatibility across all major tracking systems",
+    name: "ATS Compatibility Checker",
+    description: "Tests your resume against applicant tracking systems and suggests formatting improvements",
     icon: "🎯",
   },
   {
-    name: "Design & Formatting",
-    description: "Creates visually appealing, industry-appropriate layouts",
+    name: "Design Critic",
+    description: "Evaluates visual appeal and provides feedback on layout, typography, and industry standards",
     icon: "🎨",
   },
   {
-    name: "Writing Enhancement",
-    description: "Transforms descriptions into powerful, results-oriented statements",
+    name: "Writing Coach",
+    description: "Reviews bullet points and descriptions, suggesting more impactful, results-driven language",
     icon: "✍️",
   },
   {
-    name: "Quality Assurance",
-    description: "Comprehensive validation and consistency checking",
+    name: "Quality Inspector",
+    description: "Performs comprehensive checks for grammar, consistency, and completeness across your resume",
     icon: "✅",
   },
   {
-    name: "Performance Analytics",
-    description: "Tracks effectiveness and provides optimization insights",
+    name: "Success Predictor",
+    description: "Analyzes resume effectiveness and provides data-driven suggestions for improvement",
     icon: "📈",
   },
 ]
@@ -44,11 +44,11 @@ export function AgentShowcase() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold mb-6 text-balance">
-            Meet your AI career team. <span className="text-muted-foreground">Seven specialists working together.</span>
+            How Our AI Resume Review Works. <span className="text-muted-foreground">Seven expert agents analyze your resume.</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto text-pretty">
             {
-              "Unlike traditional resume builders, ResumeAI deploys a collaborative multi-agent system where each AI specialist contributes their expertise to perfect your career documents."
+              "Unlike basic resume checkers, ResumeSparkle provides comprehensive resume feedback through 7 specialized AI agents. Each expert reviews different aspects of your resume to ensure you get professional-grade critique and actionable improvement suggestions."
             }
           </p>
         </div>

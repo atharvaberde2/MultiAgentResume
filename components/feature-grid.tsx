@@ -33,8 +33,11 @@ export function FeatureGrid() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold mb-6 text-balance">
-            Powered by cutting-edge technology. <span className="text-muted-foreground">Built for results.</span>
+            Why Choose Our Resume Feedback Tool? <span className="text-muted-foreground">Professional features that drive results.</span>
           </h2>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto text-pretty">
+            Get more than just basic resume tips. Our AI provides professional-grade resume critique with actionable insights to improve your job search success.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

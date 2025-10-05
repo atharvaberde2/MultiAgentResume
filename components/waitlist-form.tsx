@@ -61,12 +61,17 @@ export function WaitlistForm() {
             <h2 className="text-3xl font-bold mb-4">{"You're on the list!"}</h2>
             <p className="text-xl text-muted-foreground mb-6">
               {
-                "Thank you for joining the ResumeAI waitlist. We'll notify you as soon as early access becomes available."
+                "Thank you for joining the MultiAgent Resume waitlist. You've secured 50% off for your first year! We'll notify you as soon as early access becomes available."
               }
             </p>
-            <Badge variant="secondary" className="text-sm">
-              {"Expected launch: Q2 2025"}
-            </Badge>
+            <div className="flex flex-col gap-3 items-center">
+              <Badge variant="secondary" className="text-sm px-4 py-2">
+                {"✅ 50% OFF for One Year - Locked In"}
+              </Badge>
+              <Badge variant="outline" className="text-sm">
+                {"Expected launch: Q2 2025"}
+              </Badge>
+            </div>
           </Card>
         </div>
       </section>
@@ -78,11 +83,14 @@ export function WaitlistForm() {
       <div className="container mx-auto px-4">
         <Card className="max-w-2xl mx-auto p-12 border-border/50">
           <div className="text-center mb-8">
+            <Badge variant="secondary" className="mb-4 text-sm font-medium px-4 py-2">
+              {"💎 Limited Time Offer"}
+            </Badge>
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-balance">
-              Be first to experience the future of career documents
+              Get Early Access + <span className="text-accent">50% OFF</span>
             </h2>
             <p className="text-lg text-muted-foreground text-pretty">
-              {"Join our exclusive waitlist and get early access to ResumeAI's revolutionary multi-agent platform."}
+              {"Join our exclusive waitlist and lock in 50% off for your first year. Be among the first to receive comprehensive feedback from our 7 specialized AI agents."}
             </p>
           </div>
 
@@ -121,12 +129,12 @@ export function WaitlistForm() {
           <div className="mt-8 pt-8 border-t border-border/50">
             <div className="grid grid-cols-3 gap-4 text-center text-sm text-muted-foreground">
               <div>
-                <div className="font-semibold text-foreground">Early Access</div>
-                <div>Be among the first users</div>
+                <div className="font-semibold text-foreground text-accent">50% OFF</div>
+                <div>First year discount</div>
               </div>
               <div>
-                <div className="font-semibold text-foreground">Special Pricing</div>
-                <div>Exclusive launch discount</div>
+                <div className="font-semibold text-foreground">Early Access</div>
+                <div>Be the first to use it</div>
               </div>
               <div>
                 <div className="font-semibold text-foreground">Priority Support</div>
